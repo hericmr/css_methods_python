@@ -1,53 +1,48 @@
-# Introduction to Computational Social Science methods with Python
+# Introdução à Ciência Social Computacional com Python
 
-This repository contains a full introductory course to CSS methods with Python. Teaching materials meet the criteria of a gradable university course, are fully online, self-explanatory, and freely available: the materials combine coding tutorials with recommended readings, specific teaching lessons, and experience-based guidelines; they are housed, here, in a public GitHub repository, which means, everybody can study them; they have the form of Jupyter Notebooks, which means, they have the look and feel of a manuscript, yet, they contain Python code that is fully executable in a browser window, potentially without the need to locally install Python; and they are available under a Creative Commons license which allows you to freely share and adapt them. The course consists of sessions that gradually lead participants to acquire more skills in Python.
+Edição em português brasileiro de [Introduction to Computational Social Science methods with Python](https://github.com/gesiscss/css_methods_python), curso aberto desenvolvido no âmbito do projeto Social ComQuant.
 
-## Syllabus
+O curso apresenta métodos de coleta, pré-processamento e análise de dados para pesquisa em ciências sociais. Os materiais combinam textos, referências acadêmicas, exercícios e código Python executável em notebooks Jupyter.
 
-The course consists of four sections. The first section teaches how to set up a computing infrastructure and conveys basic data management and scientific computing skills. The second section teaches students how to collect data using dedicated Python packages for using Application Programming Interfaces (APIs) and web scraping. The third section focuses on data preprocessing methods from network analysis and NLP and includes applications of Large Language Models (LLMs). The fourth section is about data analysis methods and goes into depth with network analysis and modeling, unsupervised and supervised ML, as well as topic modeling. Some datasets are repeatedly used throughout the course, among them a corpus of tweets on the topic of COVID (TweetsCOV19) from May 2020, social networks from the Copenhagen Networks Study (CNS), and the Varieties of Democracy (V-Dem) dataset on countries and principles of democracy. Whenever possible, sessions are interlinked and built on top of each other.
+**Status:** tradução inicial em andamento. A aula A1 está traduzida (revisão técnica pendente); as outras 13 aulas permanecem no idioma original. Não se trata de uma edição oficial dos autores.
 
-Read the syllabus [here](css_methods_python_syllabus.pdf).
+## Programa
 
-## Execution
+| Aula | Conteúdo | Tradução |
+|---|---|---|
+| A1 | [Infraestrutura computacional](a_introduction/1_computing_infrastructure.ipynb) | Traduzida |
+| A2 | [Gerenciamento de dados e bancos de dados relacionais](a_introduction/2_data_management_and_relational_databases.ipynb) | Pendente |
+| A3 | [Computação científica e visualização de dados](a_introduction/3_scientific_computing_and_data_visualization.ipynb) | Pendente |
+| B1 | [Coleta de dados por APIs](b_data_collection_methods/1_api_harvesting.ipynb) | Pendente |
+| B2 | [Processamento de dados e raspagem de páginas estáticas](b_data_collection_methods/2_data_parsing_and_static_web_scraping.ipynb) | Pendente |
+| B3 | [Raspagem de páginas dinâmicas](b_data_collection_methods/3_dynamic_web_scraping.ipynb) | Pendente |
+| C1 | [Construção e visualização de redes](c_data_preprocessing_methods/1_network_construction_and_visualization.ipynb) | Pendente |
+| C2 | [Construção de redes multicamadas e multimodais](c_data_preprocessing_methods/2_multilayer_and_multimodal_network_construction.ipynb) | Pendente |
+| C3 | [Processamento de linguagem natural](c_data_preprocessing_methods/3_natural_language_processing.ipynb) | Pendente |
+| D1 | [Análise de redes em nível micro e detecção de comunidades](d_data_analysis_methods/1_micro_level_network_analysis_and_community_detection.ipynb) | Pendente |
+| D2 | [Análise de redes em nível macro e modelagem de redes](d_data_analysis_methods/2_macro_level_network_analysis_and_network_modeling.ipynb) | Pendente |
+| D3 | [Aprendizado de máquina não supervisionado](d_data_analysis_methods/3_unsupervised_machine_learning.ipynb) | Pendente |
+| D4 | [Modelagem de tópicos](d_data_analysis_methods/4_topic_modeling.ipynb) | Pendente |
+| D5 | [Aprendizado de máquina supervisionado](d_data_analysis_methods/5_supervised_machine_learning.ipynb) | Pendente |
 
-<img src="https://github.com/gesiscss/css_methods_python/blob/main/images/anaconda_distribution.png" height="100" align="right"></a>
-Notebooks are developed for the Anaconda distribution 2022.10 which can be downloaded [here](https://repo.anaconda.com/archive/). For a complete guide how to set up your computing infrastructure and execute the course materials locally or in the cloud, please consult [Session A1: Computing infrastructure](a_introduction/1_computing_infrastructure.ipynb). Or click on this button and execute the materials in the Binder cloud:
+O programa original em inglês está disponível em [PDF](css_methods_python_syllabus.pdf).
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/gesiscss/css_methods_python/HEAD)
+## Como estudar
 
-## Course structure
+Comece pela [aula A1](a_introduction/1_computing_infrastructure.ipynb), que explica como utilizar Jupyter, Conda, Git e Google Colab. Para executar o código localmente, o curso original disponibiliza o [arquivo de ambiente](binder/environment.yml). O ambiente foi desenvolvido com Anaconda 2022.10; a tradução não atualiza nem garante a compatibilidade dessas dependências em versões atuais.
 
-**Section A**: [Introduction](a_introduction/)
-- Session 1: [Computing infrastructure](a_introduction/1_computing_infrastructure.ipynb) (Ready for testing)
-- Session 2: [Data management and relational databases](a_introduction/2_data_management_and_relational_databases.ipynb) (Ready for testing)
-- Session 3: [Scientific computing and data visualization](a_introduction/3_scientific_computing_and_data_visualization.ipynb) (Ready for testing)
+Os materiais originais utilizam, entre outros conjuntos de dados, TweetsCOV19, Copenhagen Networks Study (CNS) e Varieties of Democracy (V-Dem). A tradução preserva caminhos, dados e código. Consulte os termos próprios de cada fonte de dados antes de redistribuir ou reutilizar os conjuntos.
 
-**Section B**: [Data collection methods](b_data_collection_methods/)
-- Session 1: [API harvesting](b_data_collection_methods/1_api_harvesting.ipynb)
-- Session 2: [Data parsing and static web scraping](b_data_collection_methods/2_data_parsing_and_static_web_scraping.ipynb)
-- Session 3: [Dynamic web scraping](b_data_collection_methods/3_dynamic_web_scraping.ipynb)
+## Créditos
 
-**Section C**: [Data preprocessing methods](c_data_preprocessing_methods/)
-- Session 1: [Network construction and visualization](c_data_preprocessing_methods/1_network_construction_and_visualization.ipynb) (Ready for testing)
-- Session 2: [Multilayer and multimodal network construction](c_data_preprocessing_methods/2_multilayer_and_multimodal_network_construction.ipynb) (Ready for testing)
-- Session 3: [Natural Language Processing](c_data_preprocessing_methods/3_natural_language_processing.ipynb) (Ready for testing)
+**Edição original:** Şükrü Atsızelti, Haiko Lietz e N. Gizem Bacaksizlar Turbic (editores); Pouria Mirelmi, Olga Zagovora e Nicolò Gozzi (autores). As informações específicas de autoria constam de cada notebook.
 
-**Section D**: [Data analysis methods](d_data_analysis_methods/)
-- Session 1: [Micro-level network analysis and community detection](d_data_analysis_methods/1_micro_level_network_analysis_and_community_detection.ipynb) (Ready for testing)
-- Session 2: [Macro-level network analysis and network modeling](d_data_analysis_methods/2_macro_level_network_analysis_and_network_modeling.ipynb) (Ready for testing)
-- Session 3: [Unsupervised machine learning](d_data_analysis_methods/3_unsupervised_machine_learning.ipynb)
-- Session 4: [Topic modeling](d_data_analysis_methods/4_topic_modeling.ipynb) (Ready for testing)
-- Session 5: [Supervised machine learning](d_data_analysis_methods/5_supervised_machine_learning.ipynb)
+As 14 aulas originais foram desenvolvidas no projeto [Social ComQuant](https://socialcomquant.ku.edu.tr/), uma colaboração entre Koç University, GESIS – Leibniz Institute for the Social Sciences e ISI Foundation, financiada pelo programa Horizon 2020 da Comissão Europeia até 2023.
 
-## Permanent call for contribution
+**Edição brasileira:** projeto de tradução e adaptação mantido por Héric Moura. Tradução preliminar. Foram feitas alterações de idioma e pequenas notas editoriais; não se implica endosso dos autores originais.
 
-This course is initialized by 14 sessions, but more sessions can be added. For this, we invite contributions. Before starting to develop, you should contact us. When you develop, please use [this template](template.ipynb). Why should you contribute? Because science should be open, and we believe that this course has a future.
+## Licença
 
-## Who are we
+Materiais do curso sob [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br), conforme a [licença original](LICENSE.md). Os créditos e direitos de materiais de terceiros permanecem aplicáveis.
 
-This course is edited by [Şükrü Atsızelti](https://github.com/atsizelti), [Haiko Lietz](https://github.com/haikolietz), and [N. Gizem Bacaksizlar Turbic](https://github.com/ngizembacaksizlar). Authors are [Pouria Mirelmi](https://github.com/daarvag95), [Olga Zagovora](https://github.com/zagovora), and [Nicolò Gozzi](https://github.com/ngozzi). Contact us [here](mailto:satsizelti22@ku.edu.tr).
-
-## Acknowledgement
-
-<img src="https://github.com/gesiscss/css_methods_python/blob/main/images/scq.png" height="150" align="right"></a>
-The initial 14 sessions have been developed as part of the [Social ComQuant](https://socialcomquant.ku.edu.tr/) project which had been funded until 2023 as a twinning project among Koç University (Istanbul, Turkey), GESIS – Leibniz Institute for the Social Sciences (Cologne, Germany), and the ISI Foundation (Torino, Italy) under the European Commission's Horizon 2020 funding line.
+[README original (inglês)](README.en.md) · [Repositório original](https://github.com/gesiscss/css_methods_python)
